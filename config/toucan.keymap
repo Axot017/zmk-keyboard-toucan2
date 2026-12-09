@@ -31,9 +31,9 @@
         base {
             display-name = "BASE";
             bindings = <
-                &kp ESC      &kp Q        &lt NAV W    &lt SYM E     &lt NUM R     &kp T        &to ALT      &kp Y          &lt NUM U     &lt SYM I     &lt NAV O     &kp P
-                &kp LC(V)    &mt LSHFT A  &mt RALT S   &mt LCTRL D   &mt LGUI F    &kp G        &kp CAPSLOCK &kp H          &mt LGUI J    &mt LCTRL K   &mt RALT L    &mt LSHFT SEMI
-                &kp LC(C)    &kp Z        &kp X        &kp C         &kp V         &kp B        &none        &kp N          &kp M         &kp COMMA     &kp DOT       &kp FSLH
+                &kp ESC      &kp Q        &lt NAV W    &lt SYM E     &lt NUM R     &kp T        &kp Y        &lt NUM U      &lt SYM I     &lt NAV O     &kp P         &to ALT
+                &kp LC(V)    &mt LSHFT A  &mt RALT S   &mt LCTRL D   &mt LGUI F    &kp G        &kp H        &mt LGUI J     &mt LCTRL K   &mt RALT L    &mt LSHFT SEMI &kp CAPSLOCK
+                &kp LC(C)    &kp Z        &kp X        &kp C         &kp V         &kp B        &kp N        &kp M          &kp COMMA     &kp DOT       &kp FSLH      &none
                                             &none       &kp BSPC     &gresc         &kp RET     &kp SPACE    &mo NAV
             >;
         };
@@ -41,9 +41,9 @@
         num {
             display-name = "NUM";
             bindings = <
-                &none &kp RG(N1) &kp RG(N2) &kp RG(N3)  &kp RG(N4) &kp RG(N5)   &none &kp KP_PLUS  &kp N7 &kp N8 &kp N9 &kp KP_MULTIPLY
-                &none &none      &none      &kp TAB     &none      &none        &none &kp KP_MINUS &kp N4 &kp N5 &kp N6 &kp KP_SLASH
-                &none &none      &none      &kp LS(TAB) &none      &none        &none &kp KP_EQUAL &kp N1 &kp N2 &kp N3 &kp DOT
+                &none &kp RG(N1) &kp RG(N2) &kp RG(N3)  &kp RG(N4) &kp RG(N5)   &kp KP_PLUS &kp N7 &kp N8 &kp N9 &kp KP_MULTIPLY &none
+                &none &none      &none      &kp TAB     &none      &none        &kp KP_MINUS &kp N4 &kp N5 &kp N6 &kp KP_SLASH &none
+                &none &none      &none      &kp LS(TAB) &none      &none        &kp KP_EQUAL &kp N1 &kp N2 &kp N3 &kp DOT &none
                                     &none   &none       &none                     &none &none        &none
             >;
         };
@@ -51,9 +51,9 @@
         sym {
             display-name = "SYM";
             bindings = <
-                &none &kp LS(N1) &kp LS(N2) &kp LS(N3)   &kp LS(N4) &kp LS(EQUAL)   &none &kp LS(SQT) &kp MINUS      &kp LBKT      &kp RBKT      &kp BSLH
-                &none &kp LS(N5) &kp LS(N6) &kp LS(N7)   &kp LS(N8) &kp EQUAL       &none &kp GRAVE   &kp LS(N9)     &kp LS(LBKT)  &kp LS(RBKT)  &kp LS(N0)
-                &none &none      &none      &none        &kp LS(GRAVE) &none        &none &kp SQT     &kp LS(MINUS)  &kp LS(COMMA) &kp LS(DOT)   &kp LS(BSLH)
+                &none &kp LS(N1) &kp LS(N2) &kp LS(N3)   &kp LS(N4) &kp LS(EQUAL)   &kp LS(SQT) &kp MINUS &kp LBKT &kp RBKT &kp BSLH &none
+                &none &kp LS(N5) &kp LS(N6) &kp LS(N7)   &kp LS(N8) &kp EQUAL       &kp GRAVE &kp LS(N9) &kp LS(LBKT) &kp LS(RBKT) &kp LS(N0) &none
+                &none &none      &none      &none        &kp LS(GRAVE) &none        &kp SQT &kp LS(MINUS) &kp LS(COMMA) &kp LS(DOT) &kp LS(BSLH) &none
                                     &none   &none        &none                        &none &none       &none
             >;
         };
@@ -61,9 +61,9 @@
         nav {
             display-name = "NAV";
             bindings = <
-                &studio_unlock &kp N1      &kp N2        &kp N3        &kp N4        &kp N5        &none &kp N6   &kp N7          &kp N8          &kp N9          &kp N0
-                &bt BT_CLR     &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_SEL 3 &bt BT_SEL 4   &none &kp LEFT &mt LGUI DOWN   &mt LCTRL UP    &mt RALT RIGHT  &kp LSHFT
-                &kp DEL        &kp F1      &kp F2        &kp F3        &kp F4        &kp F5        &none &kp F6   &kp F7          &kp F8          &kp F9          &kp F10
+                &studio_unlock &kp N1      &kp N2        &kp N3        &kp N4        &kp N5        &kp N6 &kp N7 &kp N8 &kp N9 &kp N0 &none
+                &bt BT_CLR     &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_SEL 3 &bt BT_SEL 4   &kp LEFT &mt LGUI DOWN &mt LCTRL UP &mt RALT RIGHT &kp LSHFT &none
+                &kp DEL        &kp F1      &kp F2        &kp F3        &kp F4        &kp F5        &kp F6 &kp F7 &kp F8 &kp F9 &kp F10 &none
                                                   &none      &none       &none                       &none &kp F11 &kp F12
             >;
         };
@@ -89,9 +89,9 @@
         alt {
             display-name = "ALT";
             bindings = <
-                &kp ESC   &kp N1 &kp N2 &kp N3 &kp N4 &kp N5        &to BASE &kp Y &kp U &kp I     &kp O   &kp P
-                &kp TAB   &kp Q  &kp W  &kp E  &kp R  &kp T         &trans   &kp H &kp J &kp K     &kp L   &kp SEMI
-                &kp LSHFT &kp A  &kp S  &kp D  &kp F  &kp G         &none    &kp N &kp M &kp COMMA &kp DOT &kp FSLH
+                &kp ESC   &kp N1 &kp N2 &kp N3 &kp N4 &kp N5        &kp Y &kp U &kp I &kp O &kp P &to BASE
+                &kp TAB   &kp Q  &kp W  &kp E  &kp R  &kp T         &kp H &kp J &kp K &kp L &kp SEMI &trans
+                &kp LSHFT &kp A  &kp S  &kp D  &kp F  &kp G         &kp N &kp M &kp COMMA &kp DOT &kp FSLH &none
                                     &kp LCTRL &kp SPACE &kp LALT    &trans   &trans &trans
             >;
         };
