@@ -31,7 +31,7 @@
         base {
             display-name = "BASE";
             bindings = <
-&kp ESC  &kp Q  &lt NAV W  &lt SYM E  &lt NUM R  &kp T  &kp Y  &lt NUM U  &lt SYM I  &lt NAV O  &kp P  &to ALT  &kp LC(V)  &mt LSHFT A  &mt RALT S  &mt LCTRL D  &mt LGUI F  &kp G  &kp H  &mt LGUI J  &mt LCTRL K  &mt RALT L  &mt LSHFT SEMI  &kp CAPSLOCK  &kp LC(C)  &kp Z  &kp X  &kp C  &kp V  &kp B  &kp N  &kp M  &kp COMMA  &kp DOT  &kp FSLH  &tog 7  &none  &kp BSPC  &gresc  &kp RET  &kp SPACE  &mo NAV
+&kp ESC  &kp Q  &lt NAV W  &lt SYM E  &lt NUM R  &kp T  &kp Y  &lt NUM U  &lt SYM I  &lt NAV O  &kp P  &tog ALT  &kp LC(V)  &mt LSHFT A  &mt RALT S  &mt LCTRL D  &mt LGUI F  &kp G  &kp H  &mt LGUI J  &mt LCTRL K  &mt RALT L  &mt LSHFT SEMI  &kp CAPSLOCK  &kp LC(C)  &kp Z  &kp X  &kp C  &kp V  &kp B  &kp N  &kp M  &kp COMMA  &kp DOT  &kp FSLH  &tog 7  &none  &kp BSPC  &gresc  &kp RET  &kp SPACE  &mo NAV
             >;
         };
 
@@ -70,7 +70,7 @@
         alt {
             display-name = "ALT";
             bindings = <
-&kp ESC  &kp N1  &kp N2  &kp N3  &kp N4  &kp N5  &kp Y  &kp U  &kp I  &kp O  &kp P  &to BASE  &kp TAB  &kp Q  &kp W  &kp E  &kp R  &kp T  &kp H  &kp J  &kp K  &kp L  &kp SEMI  &trans  &kp LSHFT  &kp A  &kp S  &kp D  &kp F  &kp G  &kp N  &kp M  &kp COMMA  &kp DOT  &kp FSLH  &none  &kp LCTRL  &kp SPACE  &kp LALT  &trans  &trans  &trans
+&kp ESC  &kp N1  &kp N2  &kp N3  &kp N4  &kp N5  &kp Y  &kp U  &kp I  &kp O  &kp P  &tog BASE  &kp TAB  &kp Q  &kp W  &kp E  &kp R  &kp T  &kp H  &kp J  &kp K  &kp L  &kp SEMI  &trans  &kp LSHFT  &kp A  &kp S  &kp D  &kp F  &kp G  &kp N  &kp M  &kp COMMA  &kp DOT  &kp FSLH  &none  &kp LCTRL  &kp SPACE  &kp LALT  &trans  &trans  &trans
             >;
         };
     };
