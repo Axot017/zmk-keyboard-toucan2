@@ -31,7 +31,7 @@
         base {
             display-name = "BASE";
             bindings = <
-&kp ESC  &kp Q  &lt NAV W  &lt SYM E  &lt NUM R  &kp T  &kp Y  &lt NUM U  &lt SYM I  &lt NAV O  &kp P  &tog ALT  &kp LC(V)  &mt LSHFT A  &mt RALT S  &mt LCTRL D  &mt LGUI F  &kp G  &kp H  &mt LGUI J  &mt LCTRL K  &mt RALT L  &mt LSHFT SEMI  &kp CAPSLOCK  &kp LC(C)  &kp Z  &kp X  &kp C  &kp V  &kp B  &kp N  &kp M  &kp COMMA  &kp DOT  &kp FSLH  &tog 7  &none  &kp BSPC  &gresc  &kp RET  &kp SPACE  &mo NAV
+&kp ESC  &kp Q  &lt NAV W  &lt SYM E  &lt NUM R  &kp T  &kp Y  &lt NUM U  &lt SYM I  &lt NAV O  &kp P  &tog ALT  &kp LC(V)  &mt LSHFT A  &mt RALT S  &mt LCTRL D  &mt LGUI F  &kp G  &kp H  &mt LGUI J  &mt LCTRL K  &mt RALT L  &mt LSHFT SEMI  &kp CAPSLOCK  &mkp RCLK  &kp Z  &kp X  &kp C  &kp V  &kp B  &kp N  &kp M  &kp COMMA  &kp DOT  &kp FSLH  &tog 7  &mkp LCLK  &kp BSPC  &gresc  &kp RET  &kp SPACE  &mo NAV
             >;
         };
 
